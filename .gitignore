@@ -1,0 +1,10 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Mac / Linux junk
+.DS_Store
+
+# Build folder
+/build/
